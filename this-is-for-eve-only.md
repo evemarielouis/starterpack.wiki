@@ -4,7 +4,7 @@ https://imgbox.com/OwGtJ4Ei
 * https://imgbox.com/gallery/edit/QAJAPwW6ze/pggYYxJOIWeGUaDg
 * https://imgbox.com/g/inMggQj8ri
 * https://images2.imgbox.com/fb/0b/kpMBA1Ua_o.png (fond)
-* https://images2.imgbox.com/a5/86/sskaKYhL_o.png (bouton)
+* https://cdn.discordapp.com/attachments/1210360796194799677/1210587215109816380/buttonclose.png?ex=65eb1a33&is=65d8a533&hm=81c87c765042a7a59cdec5b1b39cb015164fd812117cace799cd15089e7d2ae4& (bouton)
 * https://images2.imgbox.com/c7/85/FUyS9zmZ_o.png (fond pack)
 * https://images2.imgbox.com/f7/53/DZNTVmdB_o.png 
 * https://images2.imgbox.com/b7/7e/9D8r1QEb_o.png
