@@ -9,3 +9,4 @@ https://imgbox.com/OwGtJ4Ei
 * https://images2.imgbox.com/f7/53/DZNTVmdB_o.png 
 * https://images2.imgbox.com/b7/7e/9D8r1QEb_o.png
 * FONDS : https://imgbox.com/g/3LCFmM4G5I
+* https://cdn.discordapp.com/attachments/1210360796194799677/1210541790470606879/backgroundimages.png?ex=65eaefe5&is=65d87ae5&hm=fd416626d71111688b6883eb3d5b7b327b43902bc60a34090059948bcb404eeb&
